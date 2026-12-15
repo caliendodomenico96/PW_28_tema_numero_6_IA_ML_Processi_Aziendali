@@ -2,6 +2,21 @@
 
 **Project Work L-31.** Il progetto simula una startup italiana B2C che offre assistenza informatica da remoto: configurazione software, account, scansione diagnostica e backup. I dati sono **interamente sintetici**; nomi, cognomi e indirizzi `example.com` servono solo per la presentazione.
 
+
+## Change History
+
+| Autore | Data | Documento| Versione | 
+|---|---|---| --- |
+| Domenico Caliendo | 5/12/2026 | Caliendo_Domenico_0312300349.docx | Rev. A |
+| Domenico Caliendo | 15/12/2026 | Caliendo_Domenico_0312300349.docx | Rev. B |
+
+- Rev. A: Sottomissione prima versione Documentazione di tesi progetto.
+- Rev. B: Rettifica Documentazione di tesi progetto post revisione commissione laurea:
+  - Correzione e Revisione Ortografica/Refusi del testo
+  - Integrazione Analisi dei risultati con tabella di corrispondenza tra le 4 fasce di frequenza definite e 4 cluster individuati dall'algoritmo K-Means, motivando la denominazione attribuita a cìascun cluster (Capitolo 8.4.2)
+  - Integrazione Formula Matematica della funzione K-Means (Capitolo 6.4)
+  - Precisare significato colonna Spesa Media (€) (Capitolo 8.4.1)
+
 ## Requisiti di sistema e librerie
 
 Ambiente di riferimento per l'esecuzione locale (Linux x86_64):
